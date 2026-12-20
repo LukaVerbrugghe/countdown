@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#07061a">
+  <meta name="description" content="Counting down to the moments that matter.">
+  <title>Countdown</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⏳</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="aurora" aria-hidden="true">
+    <span></span><span></span><span></span>
+  </div>
+  <canvas id="stars" aria-hidden="true"></canvas>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="hero">
+    <p class="eyebrow"><span class="pulse"></span><span id="now">Live</span></p>
+    <h1>Counting down<br><em>the moments that matter.</em></h1>
+  </header>
+
+  <main id="grid" class="grid" aria-live="polite"></main>
+
+  <footer class="foot">Made with ⏳ — edit <code>js/countdowns.js</code> to add your own.</footer>
+
+  <template id="card-tpl">
+    <article class="card">
+      <div class="card-glow" aria-hidden="true"></div>
+      <div class="card-head">
+        <span class="emoji"></span>
+        <div class="titles">
+          <h2 class="title"></h2>
+          <p class="meta"></p>
+        </div>
+        <span class="badge"></span>
+      </div>
+      <div class="units">
+        <div class="unit"><span class="num" data-u="d">00</span><span class="lbl">Days</span></div>
+        <div class="unit"><span class="num" data-u="h">00</span><span class="lbl">Hours</span></div>
+        <div class="unit"><span class="num" data-u="m">00</span><span class="lbl">Min</span></div>
+        <div class="unit"><span class="num" data-u="s">00</span><span class="lbl">Sec</span></div>
+      </div>
+      <div class="done-msg">🎉 It's here!</div>
+      <p class="note"></p>
+      <div class="progress" hidden><div class="bar"></div></div>
+    </article>
+  </template>
+
+  <script src="js/countdowns.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
