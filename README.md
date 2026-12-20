@@ -1,6 +1,6 @@
 # Countdown
 
-A fancy, mobile-friendly countdown page. Live at **https://lukaverbrugghe.github.io/countdown-claude/**
+A fancy, mobile-friendly countdown page. Live at **https://lukaverbrugghe.github.io/countdown/**
 
 ## Add or remove a countdown
 
