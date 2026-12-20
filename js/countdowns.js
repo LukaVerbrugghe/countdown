@@ -41,10 +41,10 @@ const COUNTDOWNS = [
     color: "#ff7ac6",
   },
   {
-    title: "First day of summer",
-    date: "2027-06-21",
-    emoji: "☀️",
-    note: "Longest day of the year",
+    title: "My angel in Leuven",
+    date: "2027-03-01",
+    emoji: "💘",
+    note: "FINALLY A HUG",
     color: "#3ee6c1",
   },
 ];
